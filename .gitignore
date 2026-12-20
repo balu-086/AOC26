@@ -1,6 +1,9 @@
 # Created by https://www.toptal.com/developers/gitignore/api/c++,cmake,vim,linux,git
 # Edit at https://www.toptal.com/developers/gitignore?templates=c++,cmake,vim,linux,git
 
+### Input files ###
+*.input
+
 ### C++ ###
 # Prerequisites
 *.d
